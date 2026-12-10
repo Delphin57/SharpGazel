@@ -1,0 +1,158 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="AudioStream" path="res://audio/collision_sounds.tres" id="1"]
+[ext_resource type="AudioStream" path="res://audio/new/bib_our.ogg" id="2"]
+[ext_resource type="AudioStream" path="res://audio/new/bib_prot.ogg" id="3"]
+[ext_resource type="AudioStream" path="res://audio/new/bib1.ogg" id="4"]
+[ext_resource type="AudioStream" path="res://audio/new/bib2.ogg" id="5"]
+[ext_resource type="AudioStream" path="res://audio/new/bib3.ogg" id="6"]
+[ext_resource type="AudioStream" path="res://audio/new/bib4.ogg" id="7"]
+[ext_resource type="AudioStream" path="res://audio/new/cikl_musika_radio.ogg" id="8"]
+[ext_resource type="AudioStream" path="res://audio/new/cikl_musika.ogg" id="9"]
+[ext_resource type="AudioStream" path="res://audio/new/dvig_final_.ogg" id="10"]
+[ext_resource type="AudioStream" path="res://audio/new/dvig1.ogg" id="11"]
+[ext_resource type="AudioStream" path="res://audio/new/dvig2.ogg" id="12"]
+[ext_resource type="AudioStream" path="res://audio/new/dvig3.ogg" id="13"]
+[ext_resource type="AudioStream" path="res://audio/new/dvigotel_protivnika_stoit.ogg" id="14"]
+[ext_resource type="AudioStream" path="res://audio/new/final_final.ogg" id="15"]
+[ext_resource type="AudioStream" path="res://audio/new/finish.ogg" id="16"]
+[ext_resource type="AudioStream" path="res://audio/new/gaz_protivnik.ogg" id="17"]
+[ext_resource type="AudioStream" path="res://audio/new/idle-dvig.ogg" id="18"]
+[ext_resource type="AudioStream" path="res://audio/new/konechnaia.ogg" id="19"]
+[ext_resource type="AudioStream" path="res://audio/new/nachalo.ogg" id="20"]
+[ext_resource type="AudioStream" path="res://audio/new/posle_conechnoi.ogg" id="21"]
+[ext_resource type="AudioStream" path="res://audio/new/posle_pisle_conechoi.ogg" id="22"]
+[ext_resource type="PackedScene" path="res://audio/new/rocet.fbx" id="23"]
+[ext_resource type="AudioStream" path="res://audio/new/rocet1121.ogg" id="24"]
+[ext_resource type="AudioStream" path="res://audio/new/ufo1.ogg" id="25"]
+[ext_resource type="AudioStream" path="res://audio/new/ui11121.ogg" id="26"]
+[ext_resource type="AudioStream" path="res://audio/new/zvuk_pronosa.ogg" id="27"]
+[ext_resource type="Font" path="res://fonts/vcrosdmonorus_vhsicons.ttf" id="28"]
+[ext_resource type="PackedScene" path="res://game/cercov.tscn" id="29"]
+[ext_resource type="Shader" path="res://game/instrument_surface.gdshader" id="30"]
+[ext_resource type="Texture2D" path="res://new_models/hdr/free_hdr_123_LDR.hdr" id="31"]
+[ext_resource type="Shader" path="res://game/orb_beam.gdshader" id="32"]
+[ext_resource type="Shader" path="res://game/rocket_flame.gdshader" id="33"]
+[ext_resource type="Shader" path="res://game/speed_blur.gdshader" id="34"]
+[ext_resource type="PackedScene" path="res://new_models/carr1 (2).fbx" id="35"]
+[ext_resource type="PackedScene" path="res://new_models/carr2 (2).fbx" id="36"]
+[ext_resource type="PackedScene" path="res://new_models/carr3 (2).fbx" id="37"]
+[ext_resource type="PackedScene" path="res://new_models/carr4 (2).fbx" id="38"]
+[ext_resource type="PackedScene" path="res://new_models/carr5 (2).fbx" id="39"]
+[ext_resource type="PackedScene" path="res://new_models/carr6 (2).fbx" id="40"]
+[ext_resource type="PackedScene" path="res://new_models/derjica_za_rul (2).fbx" id="41"]
+[ext_resource type="PackedScene" path="res://new_models/derjica_za_rul_biiib (2).fbx" id="42"]
+[ext_resource type="PackedScene" path="res://new_models/doma_i_dostoprem/doma/dom1.fbx" id="43"]
+[ext_resource type="PackedScene" path="res://new_models/doma_i_dostoprem/doma/dom2.fbx" id="44"]
+[ext_resource type="PackedScene" path="res://new_models/doma_i_dostoprem/doma/dom3.fbx" id="45"]
+[ext_resource type="PackedScene" path="res://new_models/doma_i_dostoprem/doma/dom4.fbx" id="46"]
+[ext_resource type="PackedScene" path="res://new_models/doma_i_dostoprem/doma/dom5.fbx" id="47"]
+[ext_resource type="PackedScene" path="res://new_models/doma_i_dostoprem/doma/dom6.fbx" id="48"]
+[ext_resource type="PackedScene" path="res://new_models/doma_i_dostoprem/dostoprem/bibl_push.fbx" id="49"]
+[ext_resource type="PackedScene" path="res://new_models/doma_i_dostoprem/dostoprem/dram_teatr.fbx" id="50"]
+[ext_resource type="PackedScene" path="res://new_models/doma_i_dostoprem/dostoprem/mayakovsk.fbx" id="51"]
+[ext_resource type="PackedScene" path="res://new_models/doma_i_dostoprem/dostoprem/mus_kino.fbx" id="52"]
+[ext_resource type="PackedScene" path="res://new_models/doma_i_dostoprem/dostoprem/pojar_kolonhc.fbx" id="53"]
+[ext_resource type="PackedScene" path="res://new_models/doma_i_dostoprem/dostoprem/tars_vorot.fbx" id="54"]
+[ext_resource type="PackedScene" path="res://new_models/gg_marchirutka_dver (2).fbx" id="55"]
+[ext_resource type="PackedScene" path="res://new_models/gg_marchirutka_karta (2).fbx" id="56"]
+[ext_resource type="PackedScene" path="res://new_models/gg_marchirutka_speed (2).fbx" id="57"]
+[ext_resource type="PackedScene" path="res://new_models/marchirutka_protivnik (2).fbx" id="58"]
+[ext_resource type="PackedScene" path="res://new_models/models1/fonar.fbx" id="59"]
+[ext_resource type="PackedScene" path="res://new_models/models1/nlo.fbx" id="60"]
+[ext_resource type="PackedScene" path="res://new_models/models1/otboinik.fbx" id="61"]
+[ext_resource type="PackedScene" path="res://new_models/models1/svetofor.fbx" id="62"]
+[ext_resource type="PackedScene" path="res://new_models/new_march/marshir_info.fbx" id="63"]
+[ext_resource type="PackedScene" path="res://new_models/new_march/marshir_zerkalo.fbx" id="64"]
+[ext_resource type="PackedScene" path="res://new_models/new_march/marshir1.fbx" id="65"]
+[ext_resource type="PackedScene" path="res://new_models/ostanovka_wip (2).fbx" id="66"]
+[ext_resource type="PackedScene" path="res://people/pers1.fbx" id="67"]
+[ext_resource type="PackedScene" path="res://people/pers2.fbx" id="68"]
+[ext_resource type="PackedScene" path="res://people/pers3.fbx" id="69"]
+[ext_resource type="PackedScene" path="res://people/pers4.fbx" id="70"]
+[ext_resource type="PackedScene" path="res://people/pers5.fbx" id="71"]
+[ext_resource type="Texture2D" path="res://textures/asphalt.png" id="72"]
+[ext_resource type="Texture2D" path="res://textures/finale_explosion.png" id="73"]
+[ext_resource type="Texture2D" path="res://textures/rocket_smoke.png" id="74"]
+[ext_resource type="Texture2D" path="res://textures/sidewalk.png" id="75"]
+
+[resource]
+metadata/models = Array[PackedScene]([
+    ExtResource("23"),
+    ExtResource("29"),
+    ExtResource("35"),
+    ExtResource("36"),
+    ExtResource("37"),
+    ExtResource("38"),
+    ExtResource("39"),
+    ExtResource("40"),
+    ExtResource("41"),
+    ExtResource("42"),
+    ExtResource("43"),
+    ExtResource("44"),
+    ExtResource("45"),
+    ExtResource("46"),
+    ExtResource("47"),
+    ExtResource("48"),
+    ExtResource("49"),
+    ExtResource("50"),
+    ExtResource("51"),
+    ExtResource("52"),
+    ExtResource("53"),
+    ExtResource("54"),
+    ExtResource("55"),
+    ExtResource("56"),
+    ExtResource("57"),
+    ExtResource("58"),
+    ExtResource("59"),
+    ExtResource("60"),
+    ExtResource("61"),
+    ExtResource("62"),
+    ExtResource("63"),
+    ExtResource("64"),
+    ExtResource("65"),
+    ExtResource("66"),
+    ExtResource("67"),
+    ExtResource("68"),
+    ExtResource("69"),
+    ExtResource("70"),
+    ExtResource("71"),
+])
+metadata/resources = Array[Resource]([
+    ExtResource("1"),
+    ExtResource("2"),
+    ExtResource("3"),
+    ExtResource("4"),
+    ExtResource("5"),
+    ExtResource("6"),
+    ExtResource("7"),
+    ExtResource("8"),
+    ExtResource("9"),
+    ExtResource("10"),
+    ExtResource("11"),
+    ExtResource("12"),
+    ExtResource("13"),
+    ExtResource("14"),
+    ExtResource("15"),
+    ExtResource("16"),
+    ExtResource("17"),
+    ExtResource("18"),
+    ExtResource("19"),
+    ExtResource("20"),
+    ExtResource("21"),
+    ExtResource("22"),
+    ExtResource("24"),
+    ExtResource("25"),
+    ExtResource("26"),
+    ExtResource("27"),
+    ExtResource("28"),
+    ExtResource("30"),
+    ExtResource("31"),
+    ExtResource("32"),
+    ExtResource("33"),
+    ExtResource("34"),
+    ExtResource("72"),
+    ExtResource("73"),
+    ExtResource("74"),
+    ExtResource("75"),
+])

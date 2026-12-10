@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="VisualEffects" format=3 uid="uid://cucfwp83xl0uf"]
+
+[ext_resource type="Script" uid="uid://drcpoihuopbpt" path="res://game/VisualEffects.cs" id="1_effects"]
+
+[resource]
+script = ExtResource("1_effects")
+PosterizationStrength = 1.0
+Dithering = 1.0
+LineSpeed = 2.8

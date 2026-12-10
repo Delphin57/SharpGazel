@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://op2srw48jdgk"]
+
+[ext_resource type="Script" uid="uid://d2xixb730q4q" path="res://game/Menu.cs" id="1_menu"]
+[ext_resource type="Texture2D" uid="uid://cucqqotus6kb8" path="res://audio/new/fon11.jpg" id="2_background"]
+[ext_resource type="AudioStream" uid="uid://bhk1tm825fg7f" path="res://audio/new/Menu Bass.ogg" id="3_music"]
+
+[node name="MainMenu" type="CanvasLayer" unique_id=300532160]
+process_mode = 3
+layer = 10
+script = ExtResource("1_menu")
+BackgroundImage = ExtResource("2_background")
+BackgroundMusic = ExtResource("3_music")

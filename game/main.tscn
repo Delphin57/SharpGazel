@@ -1,0 +1,95 @@
+[gd_scene format=3 uid="uid://xfdwgwy1wpts"]
+
+[ext_resource type="Script" uid="uid://tjn4hnrm544d" path="res://game/Route.cs" id="1_route"]
+[ext_resource type="Script" uid="uid://djlx736t2bqep" path="res://game/Road.cs" id="2_road"]
+[ext_resource type="Script" uid="uid://c6whgervimqnb" path="res://game/Traffic.cs" id="3_traffic"]
+[ext_resource type="Script" uid="uid://bliubsifcaiou" path="res://game/Cab.cs" id="5_cab"]
+[ext_resource type="Script" uid="uid://dtsgraq1owixo" path="res://game/Dashboard.cs" id="6_dashboard"]
+[ext_resource type="Script" uid="uid://dn4phbha6rkew" path="res://game/AudioEvents.cs" id="7_audio"]
+[ext_resource type="Script" uid="uid://cv42f7emvb7bm" path="res://game/Rival.cs" id="8_rival"]
+[ext_resource type="Script" uid="uid://dead3lv3rf7vm" path="res://game/RaceGates.cs" id="9_gates"]
+[ext_resource type="Script" uid="uid://c26f734p81qw2" path="res://game/SpeedView.cs" id="10_speed"]
+[ext_resource type="Script" uid="uid://d2xixb730q4q" path="res://game/Menu.cs" id="11_menu"]
+[ext_resource type="Script" uid="uid://bifbrsfxc5epn" path="res://game/RaceIntro.cs" id="12_intro"]
+[ext_resource type="Script" uid="uid://o3p0uflmjxuy" path="res://game/RouteSequence.cs" id="13_sequence"]
+[ext_resource type="Resource" uid="uid://cucfwp83xl0uf" path="res://game/visual_effects.tres" id="14_effects"]
+[ext_resource type="Texture2D" path="res://new_models/hdr/free_hdr_123_LDR.hdr" id="15_hdr"]
+[ext_resource type="Shader" path="res://game/city_sky.gdshader" id="16_sky"]
+
+[sub_resource type="ShaderMaterial" id="Panorama_city"]
+shader = ExtResource("16_sky")
+shader_parameter/panorama = ExtResource("15_hdr")
+
+[sub_resource type="Sky" id="Sky_city"]
+radiance_size = 2
+sky_material = SubResource("Panorama_city")
+
+[sub_resource type="Environment" id="Environment_city"]
+resource_local_to_scene = true
+background_mode = 2
+sky = SubResource("Sky_city")
+ambient_light_source = 2
+ambient_light_color = Color(0.78, 0.83, 0.83, 1)
+ambient_light_energy = 0.57
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0.49, 0.52, 0.55, 1)
+fog_sky_affect = 0.0
+fog_density = 1.0
+fog_depth_curve = 1.05
+fog_depth_begin = 9.0
+fog_depth_end = 66.0
+
+[node name="OmskGazel" type="Node3D" unique_id=453971747]
+script = ExtResource("1_route")
+
+[node name="Environment" type="WorldEnvironment" parent="." unique_id=1348436090]
+environment = SubResource("Environment_city")
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=1678782667]
+transform = Transform3D(0.7648422, 0.4343882, -0.47573447, 0, 0.7384685, 0.6742879, 0.64421767, -0.5157239, 0.5648119, 0, 0, 0)
+light_color = Color(0.94, 0.88, 0.77, 1)
+light_energy = 0.72
+shadow_enabled = true
+directional_shadow_max_distance = 54.0
+
+[node name="Road" type="Node3D" parent="." unique_id=1998700419]
+script = ExtResource("2_road")
+
+[node name="Traffic" type="Node3D" parent="." unique_id=305466107]
+script = ExtResource("3_traffic")
+
+[node name="Stops" type="Node3D" parent="." unique_id=1023866786]
+
+[node name="Gates" type="Node3D" parent="." unique_id=559735422]
+script = ExtResource("9_gates")
+
+[node name="Rival" type="Node3D" parent="." unique_id=625119695]
+script = ExtResource("8_rival")
+
+[node name="Cab" type="Node3D" parent="." unique_id=1380993222]
+script = ExtResource("5_cab")
+
+[node name="SpeedView" type="CanvasLayer" parent="." unique_id=335455805 node_paths=PackedStringArray("WorldEnvironment")]
+layer = 0
+script = ExtResource("10_speed")
+WorldEnvironment = NodePath("../Environment")
+Effects = ExtResource("14_effects")
+
+[node name="Dashboard" type="CanvasLayer" parent="." unique_id=754864432]
+script = ExtResource("6_dashboard")
+
+[node name="AudioEvents" type="Node" parent="." unique_id=610475785]
+script = ExtResource("7_audio")
+
+[node name="RaceIntro" type="Node" parent="." unique_id=761858011]
+script = ExtResource("12_intro")
+
+[node name="RouteSequence" type="Node" parent="." unique_id=287815765]
+script = ExtResource("13_sequence")
+
+[node name="PauseMenu" type="CanvasLayer" parent="." unique_id=143351383]
+process_mode = 3
+layer = 10
+script = ExtResource("11_menu")
+ForPause = true

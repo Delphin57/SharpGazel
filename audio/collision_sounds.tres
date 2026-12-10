@@ -1,0 +1,10 @@
+[gd_resource type="AudioStreamRandomizer" format=3 uid="uid://kpmndlshe5by"]
+
+[ext_resource type="AudioStream" uid="uid://dv8hmk723bh76" path="res://audio/new/kick1.ogg" id="1_kick"]
+[ext_resource type="AudioStream" uid="uid://lmu8qfbfj85i" path="res://audio/new/kick2.ogg" id="2_kick"]
+
+[resource]
+playback_mode = 1
+streams_count = 2
+stream_0/stream = ExtResource("1_kick")
+stream_1/stream = ExtResource("2_kick")
