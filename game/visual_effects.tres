@@ -4,6 +4,6 @@
 
 [resource]
 script = ExtResource("1_effects")
-PosterizationStrength = 1.0
-Dithering = 1.0
+ColorLevels = 16
+PosterizationStrength = 0.3
 LineSpeed = 2.8
